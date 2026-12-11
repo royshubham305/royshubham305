@@ -4,7 +4,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-royshubham305-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/royshubham305)
 [![Portfolio](https://img.shields.io/badge/Portfolio-omntrix-1a1a1a?style=for-the-badge&logo=netlify&logoColor=white)](https://omntrix.netlify.app)
-[![Instagram](https://img.shields.io/badge/Instagram-royshubham305-1a1a1a?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/royshubham305)
 
 **Web developer.**
 
@@ -67,6 +66,5 @@ My React and Next.js are at a basic level and improving through real projects. I
 
 - LinkedIn: [linkedin.com/in/royshubham305](https://linkedin.com/in/royshubham305)
 - Portfolio: [omntrix.netlify.app](https://omntrix.netlify.app)
-- Instagram: [@royshubham305](https://instagram.com/royshubham305)
 
 For a job, a project, or a collaboration, LinkedIn is the fastest way to reach me.
