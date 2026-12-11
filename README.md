@@ -10,7 +10,7 @@
 
 I build websites, web tools, and small products that people can actually use.
 
-Indore, Madhya Pradesh, India. Open to remote work worldwide.
+Open to remote work worldwide.
 
 </div>
 
