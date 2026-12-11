@@ -4,10 +4,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-royshubham305-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/royshubham305)
 [![Portfolio](https://img.shields.io/badge/Portfolio-omntrix-1a1a1a?style=for-the-badge&logo=netlify&logoColor=white)](https://omntrix.netlify.app)
-[![CC Foundation Web](https://img.shields.io/badge/CC_Foundation_Web-ccfoundationweb.dev-1a1a1a?style=for-the-badge)](https://ccfoundationweb.dev)
 [![Instagram](https://img.shields.io/badge/Instagram-royshubham305-1a1a1a?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/royshubham305)
 
-**Web developer and founder of CC Foundation Web.**
+**Web developer.**
 
 I build websites, web tools, and small products that people can actually use.
 
@@ -17,7 +16,7 @@ Indore, Madhya Pradesh, India. Open to remote work worldwide.
 
 ---
 
-I am Shubham Yadav, a B.Tech Computer Science graduate, 2022 to 2026. I have done freelance web work since 2022, and I run CC Foundation Web, where we build websites, online stores, and SEO for small businesses worldwide.
+I am Shubham Yadav, a B.Tech Computer Science graduate, 2022 to 2026. I have done freelance web work since 2022, building websites and web apps for clients.
 
 Most of my work is on the web. React, Next.js, TypeScript, and Tailwind on the front end. Supabase and Firebase when a project needs auth and a database. I also build Android apps and small tools when a problem needs one, and I am learning advanced DSA and system design.
 
@@ -28,7 +27,7 @@ My React and Next.js are at a basic level and improving through real projects. I
 | Area | Work |
 | --- | --- |
 | Web development | Websites and web apps with React, Next.js, TypeScript, and Tailwind CSS |
-| Client work | Websites, online stores, graphic design, digital marketing, app UI and UX, SEO, and video editing through CC Foundation Web |
+| Client work | Websites, online stores, and web apps for freelance clients |
 | Tools and products | Browser tools, PDF tools, resume tools, and small utilities that run on the device where possible |
 | Android | Companion apps and small Android products, including work published on Google Play |
 | Open source | Roy, a programming language I built and maintain in public |
@@ -57,16 +56,10 @@ My React and Next.js are at a basic level and improving through real projects. I
 
 **Also.** Video editing, storyboarding, and multimedia production
 
-## CC Foundation Web
-
-[ccfoundationweb.dev](https://ccfoundationweb.dev) is my agency site. We build for small businesses and startups, worldwide.
-
-Services are web development, graphic design, digital marketing, academic projects, app UI and UX design, SEO services, video editing, and AI automation. To start a project, use the client portal on the site. It only asks for your full name and email.
-
 ## Currently
 
 - Building and maintaining Roy in public
-- Running CC Foundation Web and taking client work
+- Taking freelance client work
 - Learning advanced DSA and system design
 - Looking for a remote web developer role, worldwide remote first, remote within India also welcome
 
@@ -74,7 +67,6 @@ Services are web development, graphic design, digital marketing, academic projec
 
 - LinkedIn: [linkedin.com/in/royshubham305](https://linkedin.com/in/royshubham305)
 - Portfolio: [omntrix.netlify.app](https://omntrix.netlify.app)
-- Agency: [ccfoundationweb.dev](https://ccfoundationweb.dev)
 - Instagram: [@royshubham305](https://instagram.com/royshubham305)
 
-For client work, start in the portal at ccfoundationweb.dev. For a job or a collaboration, LinkedIn is the fastest way to reach me.
+For a job, a project, or a collaboration, LinkedIn is the fastest way to reach me.
